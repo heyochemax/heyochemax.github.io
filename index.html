@@ -1,27 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oche Augustus Joseph — Portfolio · Graviti Studios</title>
-<meta name="description" content="AI carousels and AI video ads that turn views into buyers. Graviti Studios.">
-<meta http-equiv="refresh" content="0; url=https://muse.ai/s/oche-augustus-joseph-portfolio-uxi6xhxqxbxtdxvlxk/PJ-oJ4v0MlSAyFfed6r7sqGHiHFZIX_vKNjG3mvZ1Ek">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oche Augustus Joseph — Graviti Studios</title>
+<meta name="description" content="Graviti Studios — AI carousels and AI video ads that turn views into buyers. Portfolio of Oche Augustus Joseph.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  body { margin:0; background:#0F0C09; color:#EDE7DC; font-family: Georgia, 'Times New Roman', serif;
-         display:flex; align-items:center; justify-content:center; min-height:100vh; text-align:center; }
-  .gold { color:#D4A063; font-style: italic; }
-  a { color:#D4A063; }
-  p { font-family: Arial, sans-serif; font-size:14px; letter-spacing:.08em; text-transform:uppercase; opacity:.75; }
+  :root{
+    --esp:#0F0C09; --tob:#1A1510; --oak:#8A5220; --bronze:#C17F3E; --gold:#D4A063;
+    --parch:#F7F3EE; --cream:#EDE7DC; --mut:#a89a88; --line:#f7f3ee22;
+    --grad:linear-gradient(165deg,#8A5220 0%,#C17F3E 55%,#D4A063 100%);
+    --h:'Bricolage Grotesque',Inter,system-ui,sans-serif;
+    --b:'Inter',system-ui,sans-serif;
+    --it:'Fraunces',Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--esp);color:var(--parch);font-family:var(--b);font-weight:300;
+       min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+       padding:48px 22px;text-align:center;
+       background-image:radial-gradient(ellipse 80% 50% at 50% -10%, #8A522033, transparent);}
+  .brand{font-family:var(--h);font-weight:600;letter-spacing:.34em;text-transform:uppercase;
+         font-size:12px;color:var(--gold);margin:0 0 28px}
+  h1{font-family:var(--h);font-weight:800;line-height:.98;margin:0 0 18px;
+     font-size:clamp(44px,9vw,84px);text-transform:uppercase;letter-spacing:.01em}
+  h1 .it{font-family:var(--it);font-style:italic;font-weight:600;text-transform:none;
+          color:var(--gold);letter-spacing:0}
+  .sub{max-width:560px;margin:0 auto 34px;color:var(--cream);font-size:17px;line-height:1.65}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 40px;padding:0;list-style:none}
+  .chips li{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:12.5px;
+            letter-spacing:.12em;text-transform:uppercase;color:var(--mut);background:#1a151099}
+  .cta{display:inline-block;font-family:var(--h);font-weight:800;text-transform:uppercase;
+       letter-spacing:.06em;font-size:17px;color:var(--esp);text-decoration:none;
+       background:var(--grad);padding:17px 38px;border-radius:14px;
+       box-shadow:0 12px 34px #8A522055;transition:transform .15s ease}
+  .cta:hover{transform:translateY(-2px)}
+  .ig{margin-top:26px;font-size:14.5px;color:var(--mut)}
+  .ig a{color:var(--gold);text-decoration:none;font-family:var(--it);font-style:italic;font-size:16px}
+  footer{margin-top:56px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);opacity:.7}
 </style>
-<script>
-  window.location.replace("https://muse.ai/s/oche-augustus-joseph-portfolio-uxi6xhxqxbxtdxvlxk/PJ-oJ4v0MlSAyFfed6r7sqGHiHFZIX_vKNjG3mvZ1Ek");
-</script>
 </head>
 <body>
-  <main>
-    <h1>Oche Augustus Joseph<br><span class="gold">Portfolio</span></h1>
-    <p>Opening the portfolio…</p>
-    <p><a href="https://muse.ai/s/oche-augustus-joseph-portfolio-uxi6xhxqxbxtdxvlxk/PJ-oJ4v0MlSAyFfed6r7sqGHiHFZIX_vKNjG3mvZ1Ek">Tap here if it doesn't open</a></p>
-  </main>
+  <p class="brand">Graviti Studios</p>
+  <h1>Oche Augustus<br>Joseph — <span class="it">the work</span></h1>
+  <p class="sub">AI carousels and AI video ads that turn views into buyers, for digital marketers,
+     affiliate marketers, coaches and product creators.</p>
+  <ul class="chips">
+    <li>AI Instagram Carousels</li>
+    <li>AI Video Ads</li>
+    <li>UGC-Style Commercials</li>
+    <li>Lead Magnets</li>
+  </ul>
+  <a class="cta" href="https://muse.ai/s/oche-augustus-joseph-portfolio-uxi6xhxqxbxtdxvlxk/PJ-oJ4v0MlSAyFfed6r7sqGHiHFZIX_vKNjG3mvZ1Ek">View Portfolio</a>
+  <p class="ig">or DM me on Instagram — <a href="https://instagram.com/ocheaugustus">@ocheaugustus</a></p>
+  <footer>Hook. Hold. Hand off.</footer>
 </body>
 </html>
